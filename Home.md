@@ -1,5 +1,5 @@
-Welcome to the android-font-creator wiki!
-
+key words...
+true type font, java, library, create fonts
 
 # References
 - [stackoverflow: Creating a Truetype Font file with javafx

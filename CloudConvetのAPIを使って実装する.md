@@ -53,6 +53,7 @@ curl -L "https://api.cloudconvert.com/v1/convert" -F file=@"./sample.svg" -F "ap
 https://github.com/aioobe/cloudconvert
 
 # その他
-[]やらなければいけないこと
+
+[] やらなければいけないこと
 
 https://developer.android.com/training/articles/keystore?hl=ja#java

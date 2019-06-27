@@ -10,8 +10,8 @@
 # 1. アカウントを作る
 メールアドレスがあれば作れる。
 無料。
-
-<details><summary>## API とは？</summary><div>
+<details><summary>説明</summary><div>
+## API とは？
 
 Application Programming Interfaceの略。
 サーバー上のプログラムを動かすためのコマンドみたいなイメージ。

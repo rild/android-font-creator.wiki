@@ -54,6 +54,6 @@ https://github.com/aioobe/cloudconvert
 
 # その他
 
-[] やらなければいけないこと
+[x] やらなければいけないこと
 
 https://developer.android.com/training/articles/keystore?hl=ja#java

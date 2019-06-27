@@ -5,6 +5,7 @@
 - APIが提供されている
 - [制限付きで無料で使わせてくれる](https://cloudconvert.com/pricing)
 
+<img src="https://i.gyazo.com/785f235079ca8c72ad6e14dfb9d4b279.png">
 
 # 1. アカウントを作る
 メールアドレスがあれば作れる。

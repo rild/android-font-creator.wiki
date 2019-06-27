@@ -11,7 +11,8 @@
 メールアドレスがあれば作れる。
 無料。
 
-## API とは？
+<details><summary>## API とは？</summary><div>
+
 Application Programming Interfaceの略。
 サーバー上のプログラムを動かすためのコマンドみたいなイメージ。
 httpでリクエスト送ったりする。
@@ -23,7 +24,7 @@ httpでリクエスト送ったりする。
 秘密にすること。
 GitHubとかにアップロードをしないように気をつける。
 厳密にはAndroidのコード上に書くことは非推奨。
-
+</div></details>
 
 # 2. APIを curl コマンドで試してみる
 CloudConvert API を試してみる。

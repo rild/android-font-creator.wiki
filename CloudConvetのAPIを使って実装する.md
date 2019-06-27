@@ -59,11 +59,11 @@ Javaのプログラム上で API リクエストを送れるようにしない�
  - Androidでの動かし方がわからない
  - ライブラリがある [link](https://github.com/aioobe/cloudconvert)
 
--[ ] Retrofit で file upload ができるようにする
+- [ ] Retrofit で file upload ができるようにする
 
 
 # その他
 
--[ ] やらなければいけないこと
+- [ ] やらなければいけないこと
 
 https://developer.android.com/training/articles/keystore?hl=ja#java

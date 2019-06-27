@@ -64,6 +64,11 @@ Javaのプログラム上で API リクエストを送れるようにしない�
 
 # その他
 
-- [ ] やらなければいけないこと
+やらなければいけないこと
+- [ ] AndroidアプリでCloudConvertへのAPIリクエストを送れるようにする
+- [ ] Androidアプリでfont-svgファイルを編集できるようにする
+ - [ ] フォントのパスデータを文字のユニコードに紐づけて編集できるようにする
+ - [ ] フォントの名前を編集できるようにする
+
 
 https://developer.android.com/training/articles/keystore?hl=ja#java

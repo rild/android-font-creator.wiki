@@ -50,12 +50,20 @@ curl -L "https://api.cloudconvert.com/v1/convert" -F file=@"./sample.svg" -F "ap
 `file=@"../sample.svg"` これで svg ファイルのあるパスを指定する
 
 # 3. Android アプリに組み込んでみる
-使うもの
 
-https://github.com/aioobe/cloudconvert
+Javaのプログラム上で API リクエストを送れるようにしないといけない。
+必要なもの？
+- Android のアプリで通信ができるようにするライブラリ
+ - RetrofitでCloudConvertAPIのラッパー作る？
+- CloudConvertのAPIを実行できるようにするライブラリ
+ - Androidでの動かし方がわからない
+ - ライブラリがある [link](https://github.com/aioobe/cloudconvert)
+
+-[ ] Retrofit で file upload ができるようにする
+
 
 # その他
 
--[-] やらなければいけないこと
+-[ ] やらなければいけないこと
 
 https://developer.android.com/training/articles/keystore?hl=ja#java

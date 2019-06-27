@@ -1,3 +1,4 @@
+# 0. はじめに
 いろんなファイルの変換をしてくれるサイト
 [CloudConvert](https://cloudconvert.com/api/v1)
 
@@ -5,7 +6,7 @@
 - [制限付きで無料で使わせてくれる](https://cloudconvert.com/pricing)
 
 
-# アカウントを作る
+# 1. アカウントを作る
 メールアドレスがあれば作れる。
 無料。
 
@@ -23,7 +24,7 @@ GitHubとかにアップロードをしないように気をつける。
 厳密にはAndroidのコード上に書くことは非推奨。
 
 
-# APIを curl コマンドで試してみる
+# 2. APIを curl コマンドで試してみる
 CloudConvert API を試してみる。
 実際に svg ファイルを ttf ファイルに変換することをやってみる。
 まずは API コマンドを *自分で* 叩く(実行する)。
@@ -44,3 +45,8 @@ curl -L "https://api.cloudconvert.com/v1/convert" -F file=@"./sample.svg" -F "ap
 `apikey=kkkkkkkkkk` の部分はサイト上で取得した api key ( [API V1](https://cloudconvert.com/dashboard/api/v1/keys) )
 
 `file=@"../sample.svg"` これで svg ファイルのあるパスを指定する
+
+# 3. Android アプリに組み込んでみる
+使うもの
+
+https://github.com/aioobe/cloudconvert

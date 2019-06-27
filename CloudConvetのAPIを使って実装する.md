@@ -1,0 +1,46 @@
+いろんなファイルの変換をしてくれるサイト
+[CloudConvert](https://cloudconvert.com/api/v1)
+
+- APIが提供されている
+- [制限付きで無料で使わせてくれる](https://cloudconvert.com/pricing)
+
+
+# アカウントを作る
+メールアドレスがあれば作れる。
+無料。
+
+## API とは？
+Application Programming Interfaceの略。
+サーバー上のプログラムを動かすためのコマンドみたいなイメージ。
+httpでリクエスト送ったりする。
+
+## API key を取得する
+[API key とは](https://www.google.com/search?q=api+key&oq=api+key+&aqs=chrome..69i57j0j69i60l3j0.981j0j7&sourceid=chrome&ie=UTF-8)
+
+サイトを利用するための鍵。
+秘密にすること。
+GitHubとかにアップロードをしないように気をつける。
+厳密にはAndroidのコード上に書くことは非推奨。
+
+
+# APIを curl コマンドで試してみる
+CloudConvert API を試してみる。
+実際に svg ファイルを ttf ファイルに変換することをやってみる。
+まずは API コマンドを *自分で* 叩く(実行する)。
+最終的に、API コマンドを叩くプログラムを実装することでアプリに API リクエストを送らせる。
+
+## 必要なもの
+
+- terminal アプリとか (curl コマンドを実行できるアプリ)
+- font svg ファイル (変換する対象) 
+- CloudConvert 上で取得した api key 
+
+## 実行するコマンド
+
+```
+curl -L "https://api.cloudconvert.com/v1/convert" -F file=@"./sample.svg" -F "apikey=kkkkkkkkkk" -F "inputformat=svg" -F "outputformat=ttf" -F "input=upload" -F "wait=true" -F "download=true" > "outputfile.ttf"
+```
+
+`apikey=kkkkkkkkkk` の部分はサイト上で取得した api key ( [API V1](https://cloudconvert.com/dashboard/api/v1/keys) )
+
+`file=@"../sample.svg"` これで svg ファイルのあるパスを指定する

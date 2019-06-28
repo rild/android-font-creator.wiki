@@ -62,6 +62,12 @@ Javaのプログラム上で API リクエストを送れるようにしない�
 - [ ] Retrofit で file upload ができるようにする
 
 
+Retrofit でファイルのダウンロードをする
+https://woshidan.hatenablog.com/entry/2016/03/04/083000
+
+Retrofit でファイルのアップロードをする
+https://qiita.com/DKN915/items/272a34dff2f1fc97d79e
+
 # その他
 
 やらなければいけないこと
